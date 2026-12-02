@@ -1,0 +1,49 @@
+name: Bug report
+description: Something works incorrectly, including a wrong calculation.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never post real tax data** here: no names, tax IDs, amounts from your own return, receipts, screenshots of your documents, certificates or ELSTER details. Make up a minimal synthetic example that shows the problem.
+
+        **Bitte keine echten Steuerdaten posten.** Verwenden Sie ein erfundenes Beispiel.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `steuerwork --version`, or the image tag or digest.
+    validations:
+      required: true
+  - type: dropdown
+    id: deployment
+    attributes:
+      label: How do you run SteuerWork?
+      options:
+        - Docker Compose
+        - Podman (Quadlet)
+        - Podman Compose
+        - Built from source
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: For a calculation, include the tax year, a synthetic input and the result you expected, together with how you derived it (for example the legal source).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-real-data
+    attributes:
+      label: Data check
+      options:
+        - label: This report contains no real taxpayer data, credentials or certificates.
+          required: true

@@ -1,0 +1,27 @@
+name: Feature or tax case request
+description: Suggest a feature, or a tax case SteuerWork should support.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the situation with a synthetic example. **Never post real tax data.**
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do?
+      description: The task or tax situation, as concretely as possible (tax year, kind of taxpayer, forms involved).
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Legal or official sources
+      description: Optional. Links to statutes, BMF guidance or official ELSTER help that apply.
+  - type: checkboxes
+    id: no-real-data
+    attributes:
+      label: Data check
+      options:
+        - label: This request contains no real taxpayer data.
+          required: true
