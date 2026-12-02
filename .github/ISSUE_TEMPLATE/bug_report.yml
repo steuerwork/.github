@@ -7,7 +7,7 @@ body:
       value: |
         **Never post real tax data** here: no names, tax IDs, amounts from your own return, receipts, screenshots of your documents, certificates or ELSTER details. Make up a minimal synthetic example that shows the problem.
 
-        **Bitte keine echten Steuerdaten posten.** Verwenden Sie ein erfundenes Beispiel.
+        **Bitte keine echten Steuerdaten posten**, nur erfundene Beispiele.
   - type: input
     id: version
     attributes:

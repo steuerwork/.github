@@ -1,6 +1,6 @@
 ## SteuerWork
 
-SteuerWork ist eine selbst gehostete, quelloffene Arbeitsumgebung für deutsche Steuererklärungen. Ihre Berechnungen sind nachvollziehbar, sie läuft lokal, und Ihre Daten bleiben bei Ihnen.
+SteuerWork ist eine selbst gehostete, quelloffene Arbeitsumgebung für deutsche Steuererklärungen: nachvollziehbare Berechnungen, lokaler Betrieb, und die Daten bleiben auf dem eigenen Server.
 
 SteuerWork is a German-first, self-hosted tax preparation workbench under the AGPL.
 
